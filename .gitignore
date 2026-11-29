@@ -5,5 +5,8 @@ data/work/
 *.log
 .DS_Store
 
-# DGHS-derived ward polygons: no explicit licence yet — keep out of git until the owner decides (see DATA_SOURCES.md)
-data/out/wards.geojson
+
+# Generated game assets (npm run data)
+app/public/data/
+dist-single/
+dist-artifact/

@@ -1,0 +1,101 @@
+/* VOICE occasion (a game) · IDEA a Dhaka rider's phone: warm city map, ticket-like order cards
+   PICTURE the live map of Dhaka, full screen · COLOUR sand land, rickshaw-art pink accent, night-plum fog
+   TYPE Noto Sans Bengali for both scripts · LAYOUT map full-bleed, HUD pills top, one-thumb sheet bottom */
+:root {
+  --plum: #2b1d33; --sand: #f1e3c6; --ink: #24161f; --pink: #ff3d7f; --pink-d: #d81b60; --teal: #11b5a4; --card: #fffaf0; --muted: #6d5a63;
+  --font: 'Noto Sans Bengali', system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; min-width: 0; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: var(--plum); color: var(--ink); font: 16px/1.45 var(--font); -webkit-tap-highlight-color: transparent; }
+#app { position: fixed; inset: 0; }
+#map { position: absolute; inset: 0; background: var(--sand); }
+button { font: inherit; color: inherit; }
+
+/* HUD */
+#hud { position: absolute; top: 0; left: 0; right: 0; display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+  padding: calc(env(safe-area-inset-top, 0px) + 8px) max(10px, env(safe-area-inset-right, 0px)) 0 max(10px, env(safe-area-inset-left, 0px)); pointer-events: none; z-index: 3; }
+.pill { pointer-events: auto; background: var(--plum); color: #fff; border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 700; font-size: 15px; white-space: nowrap; box-shadow: 0 2px 0 #0004; }
+#hud-taka { background: var(--pink); }
+#hud-golis { background: var(--teal); }
+#hud-clock { background: linear-gradient(90deg, #5b3df5 var(--left, 0%), var(--plum) var(--left, 0%)); }
+#hud { flex-wrap: nowrap; }
+#hud .pill { flex: 0 0 auto; }
+#hud-clock { flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; }
+.btn-lang, .btn-menu { margin-left: auto; min-width: 44px; min-height: 36px; cursor: pointer; }
+.btn-menu { margin-left: 0; }
+
+/* Sheet */
+#sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; background: var(--card); border-radius: 18px 18px 0 0; box-shadow: 0 -4px 0 #0002;
+  padding: 14px max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 14px) max(16px, env(safe-area-inset-left, 0px));
+  max-height: 52vh; overflow-y: auto; }
+#sheet:empty { display: none; }
+#sheet h1 { font-size: 24px; line-height: 1.15; margin: 0 0 4px; }
+#sheet h2 { font-size: 18px; margin: 0 0 8px; }
+.muted { color: var(--muted); margin: 0 0 10px; }
+.small { font-size: 13px; color: var(--muted); }
+.picked { font-weight: 700; margin: 6px 0 10px; }
+
+.btn { display: block; width: 100%; min-height: 52px; border: 0; border-radius: 14px; padding: 10px 14px; font-weight: 700; font-size: 17px; cursor: pointer; margin-top: 8px; white-space: pre-line; }
+.btn-hot { background: var(--pink); color: #fff; box-shadow: 0 3px 0 var(--pink-d); }
+.btn-hot:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--pink-d); }
+.btn-ghost { background: #f0e4d0; color: var(--ink); }
+.choice-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; }
+
+.offers { display: grid; gap: 8px; }
+.offer { text-align: left; background: #fff; border: 2px dashed #e7cfa8; border-radius: 14px; padding: 10px 12px; cursor: pointer; min-height: 64px; }
+.offer:active { border-color: var(--pink); }
+.offer-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 2px; }
+.offer-n { background: var(--plum); color: #fff; border-radius: 50%; width: 24px; height: 24px; display: inline-grid; place-items: center; font-weight: 700; font-size: 14px; }
+.offer-pay { font-weight: 700; font-size: 18px; color: var(--pink-d); }
+.offer-km { color: var(--muted); white-space: nowrap; }
+.badge { background: #ffe066; border-radius: 6px; padding: 0 6px; font-size: 13px; font-weight: 700; }
+.offer-from, .offer-to { font-size: 15px; overflow-wrap: anywhere; }
+.offer-to { color: var(--muted); }
+.live { margin-top: 8px; font-weight: 700; color: var(--plum); }
+.live.late { color: var(--pink-d); }
+
+/* Modal */
+#modal { position: absolute; inset: 0; z-index: 5; background: #2b1d3399; display: grid; place-items: end center; padding: 16px; padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); }
+.modal-card { width: min(440px, 100%); background: var(--card); border-radius: 18px; padding: 18px; max-height: 80vh; overflow-y: auto; }
+.modal-card h2 { margin: 0 0 6px; font-size: 22px; }
+.modal-card h3 { margin: 14px 0 4px; font-size: 16px; }
+.modal-card p { margin: 0 0 8px; }
+.big { font-size: 22px; font-weight: 700; color: var(--pink-d); }
+.unlock { background: #fff3c4; border-radius: 10px; padding: 8px 10px; font-weight: 700; }
+.share { background: var(--plum); color: #fff; border-radius: 12px; padding: 12px; font: 16px/1.4 var(--font); white-space: pre-wrap; }
+.stats { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 8px 0; }
+.stats dt { color: var(--muted); }
+.stats dd { margin: 0; font-weight: 700; text-align: right; }
+
+/* Toast */
+#toast { position: absolute; z-index: 4; left: 50%; transform: translateX(-50%); top: calc(env(safe-area-inset-top, 0px) + 56px); background: var(--plum); color: #fff;
+  padding: 8px 14px; border-radius: 12px; font-weight: 700; max-width: calc(100% - 32px); text-align: center; box-shadow: 0 3px 0 #0004; }
+
+/* Map markers (HTML so Bangla text shapes correctly) */
+.rider { width: 38px; height: 38px; border-radius: 50%; background: var(--pink); color: #fff; display: grid; place-items: center; border: 3px solid #fff; box-shadow: 0 2px 6px #0006; }
+.mk { display: grid; place-items: center; }
+.mk-pickup { width: 32px; height: 32px; border-radius: 10px; background: #ff9f43; color: #fff; border: 2px solid #fff; box-shadow: 0 2px 4px #0005; }
+.mk-drop { color: var(--plum); filter: drop-shadow(0 2px 2px #0006); }
+.mk-drop svg { width: 34px; height: 34px; }
+.mk-offer { width: 26px; height: 26px; border-radius: 50%; background: #ff9f43; color: #fff; font-weight: 700; font-size: 14px; border: 2px solid #fff; box-shadow: 0 1px 3px #0005; }
+.mk-offer-drop { background: var(--plum); border-radius: 6px; }
+.thana-label { display: none; font-weight: 700; font-size: 13px; color: var(--plum); text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 2px #fff; pointer-events: none; white-space: nowrap; }
+.show-thanas .thana-label { display: block; }
+.pop b { display: block; font-size: 15px; }
+.pop-sub { font-size: 13px; color: var(--muted); white-space: pre-line; }
+.maplibregl-popup-content { font-family: var(--font); border-radius: 12px; }
+.maplibregl-ctrl-attrib { font-size: 11px; }
+.maplibregl-ctrl-bottom-right { bottom: 0; }
+
+/* Boot */
+#boot { position: absolute; inset: 0; z-index: 9; background: var(--plum); color: #fff; display: grid; place-content: center; text-align: center; }
+#boot[hidden] { display: none; }
+.boot-logo { font-size: 72px; font-weight: 700; color: var(--pink); line-height: 1; }
+.boot-sub { margin-top: 10px; opacity: 0.85; }
+
+@media (min-width: 760px) {
+  #sheet { left: 16px; right: auto; width: 400px; bottom: 16px; border-radius: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

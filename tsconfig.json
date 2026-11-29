@@ -8,7 +8,21 @@
     "skipLibCheck": true,
     "resolveJsonModule": true,
     "noEmit": true,
-    "types": ["node"]
+    "types": [
+      "node",
+      "vite/client"
+    ],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable",
+      "WebWorker"
+    ]
   },
-  "include": ["pipeline", "src", "tests"]
+  "include": [
+    "pipeline",
+    "app/src",
+    "tests",
+    "vite.config.ts"
+  ]
 }

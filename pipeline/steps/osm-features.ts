@@ -152,6 +152,49 @@ export async function osmFeatures(_city: CityConfig) {
   stats.water = waterStats;
   stats.waterRelations = waterRels.length;
 
+  // ---------- green / landuse areas and rail (map styling only) ----------
+  const assemble = (wayPred: (t: Tags) => boolean, relPred: (t: Tags) => boolean) => {
+    const rs = rels.filter((r) => r.tags.type === 'multipolygon' && relPred(r.tags));
+    const ids = new Set<number>();
+    for (const w of ways) if (w.tags && wayPred(w.tags)) ids.add(w.id);
+    for (const r of rs) for (const m of r.members) if (m.type === 'way' && wayById.has(m.ref)) ids.add(m.ref);
+    const nEl = new Map<number, any>();
+    const wEl: any[] = [];
+    for (const id of ids) {
+      const w = wayById.get(id)!;
+      w.refs.forEach((r, i) => nEl.set(r, { type: 'node', id: r, lon: w.coords[i][0], lat: w.coords[i][1] }));
+      wEl.push({ type: 'way', id: w.id, nodes: w.refs, tags: w.tags ?? {} });
+    }
+    return (osmtogeojson({ elements: [...nEl.values(), ...wEl, ...rs.map((r) => ({ type: 'relation', id: r.id, members: r.members, tags: r.tags }))] } as any, { flatProperties: true } as any).features as GeoJSON.Feature[]);
+  };
+  const landKind = (t: Tags): string | null => {
+    if (t.leisure === 'park' || t.leisure === 'garden' || t.landuse === 'recreation_ground' || t.landuse === 'village_green') return 'park';
+    if (t.leisure === 'pitch' || t.leisure === 'stadium' || t.leisure === 'playground' || t.leisure === 'sports_centre') return 'pitch';
+    if (t.landuse === 'grass' || t.landuse === 'meadow' || t.natural === 'grassland' || t.natural === 'scrub') return 'grass';
+    if (t.landuse === 'forest' || t.natural === 'wood') return 'wood';
+    if (t.landuse === 'cemetery' || t.amenity === 'grave_yard') return 'cemetery';
+    if (t.landuse === 'farmland' || t.landuse === 'orchard' || t.landuse === 'plant_nursery') return 'farm';
+    if (t.natural === 'wetland') return 'wetland';
+    if (t.natural === 'sand' || t.natural === 'beach') return 'sand';
+    if (t.aeroway === 'aerodrome') return 'airport';
+    if (t.landuse === 'industrial') return 'industrial';
+    return null;
+  };
+  const landuse: GeoJSON.Feature[] = [];
+  for (const f of assemble((t) => !!landKind(t), (t) => !!landKind(t))) {
+    if (f.geometry.type !== 'Polygon' && f.geometry.type !== 'MultiPolygon') continue;
+    const kind = landKind(f.properties as Tags);
+    if (kind) landuse.push({ type: 'Feature', geometry: f.geometry, properties: { kind } });
+  }
+  const rail: GeoJSON.Feature[] = [];
+  for (const w of ways) {
+    const r = w.tags?.railway;
+    if (!r || w.coords.length < 2 || !['rail', 'subway', 'light_rail', 'narrow_gauge'].includes(r)) continue;
+    rail.push(turf.lineString(w.coords, { kind: r === 'subway' ? 'metro' : 'rail', bridge: !!w.tags!.bridge }));
+  }
+  stats.landuse = landuse.length;
+  stats.rail = rail.length;
+
   // ---------- POIs ----------
   const poiOut: GeoJSON.Feature[] = [];
   const poiStats: Record<string, number> = {};
@@ -180,6 +223,8 @@ export async function osmFeatures(_city: CityConfig) {
   writeFileSync(join(WORK_DIR, 'roads.geojson'), JSON.stringify(turf.featureCollection(roads as any)));
   writeFileSync(join(WORK_DIR, 'water.geojson'), JSON.stringify(turf.featureCollection(water as any)));
   writeFileSync(join(WORK_DIR, 'pois.geojson'), JSON.stringify(turf.featureCollection(poiOut as any)));
+  writeFileSync(join(WORK_DIR, 'landuse.geojson'), JSON.stringify(turf.featureCollection(landuse as any)));
+  writeFileSync(join(WORK_DIR, 'rail.geojson'), JSON.stringify(turf.featureCollection(rail as any)));
   writeFileSync(join(WORK_DIR, 'osm-stats.json'), JSON.stringify(stats, null, 1));
   log(`osm-features: ${roads.length} roads (${Object.entries(stats.kmByClass).map(([k, v]) => `${k} ${(v as number).toFixed(0)} km`).join(', ')}), ${water.length} water features, ${poiOut.length} POIs`);
 }

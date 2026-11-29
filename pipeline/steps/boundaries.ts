@@ -45,11 +45,13 @@ async function loadWards(city: CityConfig, cc: 'DNCC' | 'DSCC', sourceId: string
   const out: Poly[] = [];
   for (const f of data.features as Poly[]) {
     const p = f.properties as any;
+    // The fallback mirror holds both corporations in one file, with normalised property names.
+    if (p.city_corp && p.city_corp !== cc) continue;
     const no = Number(String(p.ward_no).replace(/\D/g, ''));
     if (!Number.isFinite(no) || no <= 0) { errors.push(`${cc}: unparseable ward_no ${p.ward_no}`); continue; }
     out.push(clean({
       type: 'Feature', geometry: f.geometry,
-      properties: { id: `${cc}-${String(no).padStart(2, '0')}`, cc, ward: no, zone: p.cc_zone ?? null, dghsWardId: p.ward_id ?? null, dghsPopulation: p.population ?? null },
+      properties: { id: `${cc}-${String(no).padStart(2, '0')}`, cc, ward: no, zone: p.cc_zone ?? p.zone ?? null, dghsWardId: p.ward_id ?? p.dghs_ward_id ?? null, dghsPopulation: p.population ?? null },
     }));
   }
   return out;

@@ -62,15 +62,19 @@ export const dhaka: CityConfig = {
       url: 'https://dashboard.dghs.gov.bd/files/geojason/phc/dncc.js',
       fallbackUrls: ['https://web.archive.org/web/20250422141623id_/https://dashboard.dghs.gov.bd/files/geojason/phc/dncc.js'],
       file: 'dncc.js',
-      licence: 'Government of Bangladesh public dashboard data; no explicit licence stated (see DATA_SOURCES.md)',
+      licence: 'Government of Bangladesh public dashboard data; used with the project owner’s permission (2026-11-30)',
       attribution: 'Directorate General of Health Services (DGHS), EPI GIS dashboard',
       usedFor: 'DNCC ward polygons (54 wards)',
       headers: { 'User-Agent': 'Mozilla/5.0 (goli-data-pipeline)' },
     },
     dghsDscc: {
       url: 'https://dashboard.dghs.gov.bd/files/geojason/phc/dscc.js',
+      // Live DGHS server returned HTTP 502 throughout Nov 2026 and dscc.js was never archived.
+      // Fallback: a GeoJSON mirror of the same DGHS layers (all 129 wards), pinned to a commit.
+      // Its DNCC half matches the original DGHS dncc.js with IoU >= 0.9998 per ward (rounding only).
+      fallbackUrls: ['https://raw.githubusercontent.com/scornik/Dengue-Watch-BD/89e965728a0857d6519f6a7ea004f4683dc5738b/supabase/seed/wards.geojson'],
       file: 'dscc.js',
-      licence: 'Government of Bangladesh public dashboard data; no explicit licence stated (see DATA_SOURCES.md)',
+      licence: 'Government of Bangladesh public dashboard data; used with the project owner’s permission (2026-11-30)',
       attribution: 'Directorate General of Health Services (DGHS), EPI GIS dashboard',
       usedFor: 'DSCC ward polygons (75 wards)',
       headers: { 'User-Agent': 'Mozilla/5.0 (goli-data-pipeline)' },

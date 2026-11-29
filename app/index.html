@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#2b1d33" />
+  <meta name="claude:viewport-fit-sides" content="cover" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23ff3d7f%22/%3E%3C/svg%3E" />
+  <title>গলি — Goli</title>
+</head>
+<body>
+  <div id="app">
+    <div id="map" aria-label="Dhaka map"></div>
+    <header id="hud" hidden>
+      <div class="pill" id="hud-taka" aria-label="taka"></div>
+      <div class="pill" id="hud-clock"></div>
+      <div class="pill" id="hud-golis"></div>
+      <button class="pill btn-lang" id="btn-lang" type="button">EN</button>
+      <button class="pill btn-menu" id="btn-menu" type="button" aria-label="menu">☰</button>
+    </header>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <section id="sheet" aria-live="polite"></section>
+    <div id="modal" hidden><div class="modal-card" id="modal-card"></div></div>
+    <div id="boot"><div class="boot-logo">গলি</div><div class="boot-sub" id="boot-msg">ঢাকার ম্যাপ লোড হচ্ছে…</div></div>
+  </div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

@@ -27,7 +27,8 @@ Living document. Each decision says what we chose, why, and whether it is a defa
 - **Thanas:** the canonical list is the 50 thanas of Census 2022 (which match the DMP list 1:1 after spelling aliases). See `data/curated/thanas.json` and `reports/boundary_verification.md`.
 - **Wards:** DNCC 1–54 and DSCC 1–75 (the post-2016 scheme). Census code "98" in DNCC is the Cantonment non-ward area; it is not a ward and is excluded from counts.
 - **Polygon policy:** a thana or ward only gets a polygon from a real source. Derived polygons are allowed only when they are exact by construction (a newer thana that Census 2022 defines as whole wards = the union of those ward polygons). Otherwise the build reports the gap and **fails** on the 50/54/75 check rather than guessing.
-- **Open decision (yours):** the game unit for fog of war — thanas (50, as briefed) vs wards (129). See the Phase 0 report.
+- **Decision (2026-11-30): wards are the unlock unit.** All 129 wards come from one government source (DGHS) and match Census 2022 exactly. Thanas are shown as labels and as groupings of wards (Census 2022 ward→thana mapping; a split ward belongs to the thana holding most of its population). The verify step still fails on wrong 50 / 54 / 75 counts; "exact thana polygon" is now informational.
+- **DSCC wards** come from a pinned GeoJSON mirror of the same DGHS layers (the live DGHS server returned 502 all through Nov 2026). The mirror's DNCC half matches the original DGHS file per ward with IoU ≥ 0.9998.
 
 ## Landmarks
 - **verified = two independent sources agree**: an OSM feature and a Wikidata item within a per-landmark tolerance (default 300 m; larger for campuses, lakes, rivers, the airport). Fallback second source: an official address (e.g. Petrocentre, 3 Kawran Bazar C/A from petrobangla.org.bd) that must lie within a stated distance of a known place.
@@ -46,3 +47,14 @@ Living document. Each decision says what we chose, why, and whether it is a defa
 - Pure Node/TypeScript pipeline (`npm run data`), because the dev machine has no Python/GDAL/tippecanoe/Docker. Steps are re-runnable one at a time: `npm run data:step -- <name>`.
 - City-specific settings live in `pipeline/config/<city>.ts`. Steps only read from config and `data/curated/`, so another city needs a new config and curated lists, not new code.
 - The verify step runs last and exits non-zero on wrong counts, after every other output and report has been written.
+
+## Phase 1 game decisions (2026-11-30)
+- **Whole city playable, not just the pilot.** The pilot ward (DNCC-26, Karwan Bazar/Tejgaon) is the one-tap default start; any ward can be your "amar para".
+- **Loop:** 3 order cards (real food place → real shop/office/home/landmark) → tap one → the rider auto-routes to the pickup, then the drop-off → pay on time, half if late, tip if very early. Order weights: Census 2022 ward population × time of day (offices at lunch, homes in the evening).
+- **Time:** 1 real second = 15 game seconds. A shift is 60 riding minutes from 9:00 (morning rush), about 4–5 real minutes. Then a summary with an emoji card (the start of the daily challenge).
+- **Traffic:** deterministic (seeded hash) per edge and 15-minute bucket. Rush-hour curve (9:00, 13:15, 18:30). Arterials jam most, golis hardly. Bicycles weave through jams (45 % of the delay), motorbikes 70 %, CNGs 100 %. Random "jam events" on arterial/main roads trigger the pop-up: sit in it, or take the goli detour (time-dependent A* with the jam avoided and main roads penalised). Both ETAs are shown.
+- **Golis:** riding a goli edge for the first time "discovers" it: +৳3, a teal line on your map, kept in localStorage.
+- **Fog of war:** locked wards are dark, their neighbours half-dark. Delivering into a locked ward unlocks it. A third of offers deliberately go to a neighbouring locked ward ("নতুন এলাকা!").
+- **Labels are HTML, not map text.** MapLibre's canvas text has no complex-script shaping, so Bengali conjuncts would break. Thana labels, popups and the HUD are HTML (Noto Sans Bengali subset, self-hosted), with greedy declutter by population.
+- **Map tiles:** PMTiles v3 written by our own Node writer (`pipeline/lib/pmtiles-writer.ts`, read back with the official reader in a test). One z10–12 archive plus a 3 × 3 grid of z13–15 archives, each fetched whole the first time the view needs it. No HTTP range requests are required, so any static host works.
+- **Not yet in Phase 1:** rain/waterlogging, upgrades/shop, metro fast-travel, sound, swipe-at-junction controls, PWA offline. These are Phase 2/3.

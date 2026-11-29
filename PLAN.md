@@ -38,3 +38,12 @@ Mobile-first browser game on the real map of Dhaka. This file is the working pla
 - **P1:** Vite + TS + MapLibre + PMTiles; routing graph chunked per area, A* in a Web Worker; deterministic seeded traffic; order generator; HUD; deploy to GitHub Pages / Cloudflare Pages.
 - **P2:** all chunks, fog of war by thana, rain/waterlogging from elevation + OSM flood tags, shop + upgrades, journal, i18n (bn default / en), subset Bangla font, sound.
 - **P3:** daily seed + scoring interface (`ScoreSink` with local impl, leaderboard later), emoji result card, service worker, perf numbers (4× CPU, slow 4G), contrast/font-size settings, attribution screen.
+
+## Phase 1 status (2026-11-30)
+Owner decisions: ward data may be used (permission given); every other decision is delegated. Done:
+- [x] DSCC wards (129/129), verify passes (50 / 54 / 75)
+- [x] Vector tiles → chunked PMTiles (6.0 MB city), routing graph chunks (5.9 MB), places, ward neighbours, thana label points
+- [x] Vite + TS + MapLibre game: onboarding ("amar para"), offers, auto-routing in a Web Worker, deterministic traffic, jam pop-up with goli detour, scoring, fog of war by ward, goli discovery, shift summary, journal + credits, Bangla UI with English toggle
+- [x] Tests: 24 unit/integration (routing, traffic, graph build, real Dhaka route); browser smoke + perf script
+- [x] Playable link (private artifact): https://claude.ai/artifact/WCdFHDp7SMM4wPHNZXyeXW
+- [ ] Real-phone test by the owner

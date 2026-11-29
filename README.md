@@ -2,7 +2,7 @@
 
 A mobile-first browser game on the real map of Dhaka. You ride for a fictional delivery app through real streets. Jam, rain and waterlogging are the opponent, and the small lanes (golis) are your edge.
 
-**Status:** Phase 0 (data) — see [PLAN.md](PLAN.md). There is no playable game yet.
+**Status:** Phase 1 playable prototype — see [PLAN.md](PLAN.md). Play: https://claude.ai/artifact/WCdFHDp7SMM4wPHNZXyeXW (private link).
 
 ## Quick start
 
@@ -15,11 +15,14 @@ npm run data:step -- landmarks   # re-run a single step
 npm run data -- --refresh        # re-download all sources (new OSM extract etc.)
 npm test                  # unit tests
 npm run typecheck
+npm run dev               # play locally (http://localhost:5173, also on your phone via LAN IP)
+npm run build             # static site → dist/ (any static host: GitHub/Cloudflare Pages)
+npm run perf -- --gpu     # browser smoke + performance test (needs Edge or Chrome)
 ```
 
 > **Windows note:** run `npm test` from PowerShell or the VS Code terminal. Under Git Bash, vitest resolves the project root through `/e/...` and loads twice ("failed to find the current suite").
 
-`npm run data` **exits non-zero** if the administrative counts are not exactly 50 thanas / 54 DNCC wards / 75 DSCC wards. It still writes every output and report first, so you can read why. Currently it fails, on purpose: see `reports/boundary_verification.md`.
+`npm run data` **exits non-zero** if the administrative counts are not exactly 50 thanas / 54 DNCC wards / 75 DSCC wards. It still writes every output and report first, so you can read why. Currently it passes (50 / 54 / 75); thana polygon exactness is reported as information in `reports/boundary_verification.md`.
 
 ## Pipeline steps
 
@@ -32,6 +35,8 @@ npm run typecheck
 | `landmarks` | Curated + automatic landmarks, each checked OSM ↔ Wikidata | `data/out/landmarks.geojson`, `reports/landmarks.md` |
 | `metro` | MRT Line 6 stations (DMTCL list) + OSM geometry + operating status | `data/out/metro.geojson`, `reports/metro.md` |
 | `completeness` | OSM completeness per thana/ward (road km/km², buildings/km², per-capita) | `reports/osm_completeness.md` |
+| `tiles` | Vector tiles → chunked PMTiles archives | `app/public/data/tiles/` |
+| `graph` | Routing graph chunks, places, ward neighbours, thana labels | `app/public/data/` |
 | `docs` | Regenerates the source table in DATA_SOURCES.md | `DATA_SOURCES.md` |
 | `verify` | Count checks; **fails the build** on mismatch | `reports/boundary_verification.md` |
 

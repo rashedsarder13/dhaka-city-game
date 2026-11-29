@@ -15,6 +15,8 @@ import { landmarks } from './steps/landmarks.js';
 import { metro } from './steps/metro.js';
 import { completeness } from './steps/completeness.js';
 import { docs } from './steps/docs.js';
+import { tiles } from './steps/tiles.js';
+import { graph } from './steps/graph.js';
 import { verify } from './steps/verify.js';
 
 const CITIES: Record<string, CityConfig> = { dhaka };
@@ -37,6 +39,8 @@ const STEPS: Step[] = [
   { name: 'landmarks', run: landmarks },
   { name: 'metro', run: metro },
   { name: 'completeness', run: completeness },
+  { name: 'tiles', run: tiles },
+  { name: 'graph', run: graph },
   { name: 'docs', run: docs },
   // verify must stay last: it fails the build on wrong counts, after all outputs exist.
   { name: 'verify', run: verify },
