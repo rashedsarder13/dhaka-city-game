@@ -50,4 +50,4 @@ Every dataset the game uses, where it came from, under which licence, and what i
 | dmp.gov.bd | Serves a JavaScript bot-verification page to automated clients; could not be read. |
 | Wikidata ward/thana items | Exist (e.g. Q115777778 "Ward No. 30, DNCC") but have no geometry and mostly no coordinates. |
 | GitHub `scornik/Dengue-Watch-BD` `wards.geojson` | Contains all 129 DGHS wards, but the repository is **AGPL-3.0**. Not used; listed as an option. |
-| Overture Maps transportation | See the Phase 0 report. |
+| Overture Maps transportation (release 2026-11-18.0, queried 2026-11-30 with DuckDB, bbox 90.32–90.52 E / 23.66–23.91 N) | 72,610 road segments; every one sourced from OpenStreetMap except a single TomTom service segment (~0 km). Overture adds no road coverage for Dhaka beyond OSM, so it is not used. |
