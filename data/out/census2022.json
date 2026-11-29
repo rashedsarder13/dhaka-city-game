@@ -1,0 +1,1820 @@
+{
+ "source": "Bangladesh Bureau of Statistics, Population and Housing Census 2022 (via citypopulation.de)",
+ "censusDate": "2022-06-14",
+ "totals": {
+  "DNCC": 5990723,
+  "DSCC": 4305063
+ },
+ "thanaParts": [
+  {
+   "cc": "DNCC",
+   "name": "Adabor",
+   "nameBn": "আদাবর",
+   "geocode": "2625002",
+   "pop": 215246,
+   "wikidata": "Q18109368",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 30,
+     "part": false,
+     "pop": 197270,
+     "geocode": "2625002030",
+     "wikidata": "Q115777778"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 33,
+     "part": true,
+     "pop": 17976,
+     "geocode": "2625002033",
+     "wikidata": "Q115777781"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Badda",
+   "nameBn": "বাড্ডা",
+   "geocode": "2625004",
+   "pop": 375604,
+   "wikidata": "Q4840673",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 21,
+     "part": false,
+     "pop": 89189,
+     "geocode": "2625004021",
+     "wikidata": "Q115777769"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 37,
+     "part": false,
+     "pop": 118590,
+     "geocode": "2625004037"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 38,
+     "part": false,
+     "pop": 109542,
+     "geocode": "2625004038"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 41,
+     "part": false,
+     "pop": 38609,
+     "geocode": "2625004041"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 42,
+     "part": false,
+     "pop": 19674,
+     "geocode": "2625004042"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Banani",
+   "nameBn": "বনানী",
+   "geocode": "2625007",
+   "pop": 184476,
+   "wikidata": "Q24943561",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 19,
+     "part": true,
+     "pop": 86046,
+     "geocode": "2625007019",
+     "wikidata": "Q115777767"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 20,
+     "part": true,
+     "pop": 98430,
+     "geocode": "2625007020",
+     "wikidata": "Q115777768"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Bhasantek",
+   "geocode": "2625021",
+   "pop": 117971,
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 15,
+     "part": true,
+     "pop": 117971,
+     "geocode": "2625021015",
+     "wikidata": "Q115777762"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Bhatara",
+   "nameBn": "ভাটারা",
+   "geocode": "2625022",
+   "pop": 324304,
+   "wikidata": "Q38249272",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 17,
+     "part": true,
+     "pop": 139938,
+     "geocode": "2625022017",
+     "wikidata": "Q115777764"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 39,
+     "part": false,
+     "pop": 74320,
+     "geocode": "2625022039"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 40,
+     "part": false,
+     "pop": 110046,
+     "geocode": "2625022040"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Biman Bandar",
+   "nameBn": "বিমানবন্দর",
+   "geocode": "2625006",
+   "pop": 7424,
+   "wikidata": "Q62332456",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 1,
+     "part": true,
+     "pop": 2091,
+     "geocode": "2625006047",
+     "wikidata": "Q25383994"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 50,
+     "part": true,
+     "pop": 5333,
+     "geocode": "2625006050"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Cantonment",
+   "nameBn": "ক্যান্টনমেন্ট",
+   "geocode": "2625008",
+   "pop": 135785,
+   "wikidata": "Q5034015",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 15,
+     "part": true,
+     "pop": 64231,
+     "geocode": "2625008015",
+     "wikidata": "Q115777762"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 98,
+     "part": false,
+     "pop": 71554,
+     "geocode": "2625008098"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Dakshinkhan",
+   "nameBn": "দক্ষিণখান",
+   "geocode": "2625010",
+   "pop": 396942,
+   "wikidata": "Q24906768",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 47,
+     "part": false,
+     "pop": 94607,
+     "geocode": "2625010047",
+     "wikidata": "Q115777792"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 48,
+     "part": true,
+     "pop": 75880,
+     "geocode": "2625010048"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 49,
+     "part": false,
+     "pop": 107370,
+     "geocode": "2625010049"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 50,
+     "part": true,
+     "pop": 119085,
+     "geocode": "2625010050"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Darus Salam",
+   "nameBn": "দারুস সালাম",
+   "geocode": "2625011",
+   "pop": 211296,
+   "wikidata": "Q60771890",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 9,
+     "part": false,
+     "pop": 76445,
+     "geocode": "2625011009",
+     "wikidata": "Q115777755"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 10,
+     "part": false,
+     "pop": 92961,
+     "geocode": "2625011010",
+     "wikidata": "Q115777756"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 12,
+     "part": true,
+     "pop": 41890,
+     "geocode": "2625011012",
+     "wikidata": "Q115777758"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Dhanmondi",
+   "nameBn": "ধানমন্ডি",
+   "geocode": "2625016",
+   "pop": 26790,
+   "wikidata": "Q3347571",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 34,
+     "part": true,
+     "pop": 26790,
+     "geocode": "2625016034",
+     "wikidata": "Q115777784"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Gulshan",
+   "nameBn": "গুলশান",
+   "geocode": "2625026",
+   "pop": 110216,
+   "wikidata": "Q3347768",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 18,
+     "part": false,
+     "pop": 63097,
+     "geocode": "2625026018",
+     "wikidata": "Q115777765"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 19,
+     "part": true,
+     "pop": 35260,
+     "geocode": "2625026019",
+     "wikidata": "Q115777767"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 20,
+     "part": true,
+     "pop": 11859,
+     "geocode": "2625026020",
+     "wikidata": "Q115777768"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Hatirjheel",
+   "nameBn": "হাতিরঝিল",
+   "geocode": "2625027",
+   "pop": 79974,
+   "wikidata": "Q113330693",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 22,
+     "part": true,
+     "pop": 79974,
+     "geocode": "2625027022",
+     "wikidata": "Q115777770"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Kafrul",
+   "nameBn": "কাফরুল",
+   "geocode": "2625030",
+   "pop": 339789,
+   "wikidata": "Q6346241",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 4,
+     "part": false,
+     "pop": 95092,
+     "geocode": "2625030004",
+     "wikidata": "Q115777749"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 14,
+     "part": true,
+     "pop": 100387,
+     "geocode": "2625030014",
+     "wikidata": "Q115777761"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 16,
+     "part": false,
+     "pop": 144310,
+     "geocode": "2625030016",
+     "wikidata": "Q115777763"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Khilkhet",
+   "nameBn": "খিলক্ষেত",
+   "geocode": "2625037",
+   "pop": 176429,
+   "wikidata": "Q30626546",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 17,
+     "part": true,
+     "pop": 142761,
+     "geocode": "2625037017",
+     "wikidata": "Q115777764"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 43,
+     "part": false,
+     "pop": 19337,
+     "geocode": "2625037043"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 48,
+     "part": true,
+     "pop": 14331,
+     "geocode": "2625037048"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Mirpur",
+   "nameBn": "মিরপুর",
+   "geocode": "2625048",
+   "pop": 546212,
+   "wikidata": "Q3351227",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 7,
+     "part": true,
+     "pop": 68103,
+     "geocode": "2625048007",
+     "wikidata": "Q115777753"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 11,
+     "part": false,
+     "pop": 114885,
+     "geocode": "2625048011",
+     "wikidata": "Q115777757"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 12,
+     "part": true,
+     "pop": 93518,
+     "geocode": "2625048012",
+     "wikidata": "Q115777758"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 13,
+     "part": false,
+     "pop": 173330,
+     "geocode": "2625048013",
+     "wikidata": "Q115777760"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 14,
+     "part": true,
+     "pop": 96376,
+     "geocode": "2625048014",
+     "wikidata": "Q115777761"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Mohammadpur",
+   "nameBn": "মোহাম্মদপুর",
+   "geocode": "2625050",
+   "pop": 527789,
+   "wikidata": "Q3347514",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 29,
+     "part": false,
+     "pop": 57416,
+     "geocode": "2625050029",
+     "wikidata": "Q115777777"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 31,
+     "part": false,
+     "pop": 49049,
+     "geocode": "2625050031",
+     "wikidata": "Q115777779"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 32,
+     "part": false,
+     "pop": 73267,
+     "geocode": "2625050032",
+     "wikidata": "Q115777780"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 33,
+     "part": true,
+     "pop": 248882,
+     "geocode": "2625050033",
+     "wikidata": "Q115777781"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 34,
+     "part": true,
+     "pop": 99175,
+     "geocode": "2625050034",
+     "wikidata": "Q115777784"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Pallabi",
+   "nameBn": "পল্লবী",
+   "geocode": "2625064",
+   "pop": 597592,
+   "wikidata": "Q3349084",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 2,
+     "part": false,
+     "pop": 213061,
+     "geocode": "2625064002",
+     "wikidata": "Q25513954"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 3,
+     "part": false,
+     "pop": 104231,
+     "geocode": "2625064003",
+     "wikidata": "Q115777748"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 5,
+     "part": false,
+     "pop": 133707,
+     "geocode": "2625064005",
+     "wikidata": "Q115777750"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 6,
+     "part": true,
+     "pop": 106041,
+     "geocode": "2625064006",
+     "wikidata": "Q115777752"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 15,
+     "part": true,
+     "pop": 40552,
+     "geocode": "2625064015",
+     "wikidata": "Q115777762"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Ramna",
+   "nameBn": "রমনা",
+   "geocode": "2625066",
+   "pop": 143698,
+   "wikidata": "Q7215487",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 35,
+     "part": false,
+     "pop": 79726,
+     "geocode": "2625066035",
+     "wikidata": "Q115777787"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 36,
+     "part": false,
+     "pop": 63972,
+     "geocode": "2625066036",
+     "wikidata": "Q115777789"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Rampura",
+   "nameBn": "রামপুরা",
+   "geocode": "2625067",
+   "pop": 160814,
+   "wikidata": "Q47460043",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 22,
+     "part": true,
+     "pop": 91461,
+     "geocode": "2625067022",
+     "wikidata": "Q115777770"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 23,
+     "part": false,
+     "pop": 69353,
+     "geocode": "2625067023",
+     "wikidata": "Q115777771"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Rupnagar",
+   "geocode": "2625070",
+   "pop": 178030,
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 6,
+     "part": true,
+     "pop": 122322,
+     "geocode": "2625070006",
+     "wikidata": "Q115777752"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 7,
+     "part": true,
+     "pop": 55708,
+     "geocode": "2625070007",
+     "wikidata": "Q115777753"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Shah Ali",
+   "nameBn": "শাহ আলী",
+   "geocode": "2625074",
+   "pop": 151760,
+   "wikidata": "Q64781432",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 7,
+     "part": true,
+     "pop": 6564,
+     "geocode": "2625074007",
+     "wikidata": "Q115777753"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 8,
+     "part": false,
+     "pop": 145196,
+     "geocode": "2625074008",
+     "wikidata": "Q115777754"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Sher-e-Bangla Nagar",
+   "nameBn": "শেরে বাংলা নগর",
+   "geocode": "2625080",
+   "pop": 142643,
+   "wikidata": "Q7494590",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 27,
+     "part": false,
+     "pop": 77737,
+     "geocode": "2625080027",
+     "wikidata": "Q115777775"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 28,
+     "part": false,
+     "pop": 64906,
+     "geocode": "2625080028",
+     "wikidata": "Q115777776"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Tejgaon",
+   "nameBn": "তেজগাঁও",
+   "geocode": "2625090",
+   "pop": 123160,
+   "wikidata": "Q3351196",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 25,
+     "part": true,
+     "pop": 57809,
+     "geocode": "2625090025",
+     "wikidata": "Q97252810"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 26,
+     "part": false,
+     "pop": 65351,
+     "geocode": "2625090026",
+     "wikidata": "Q115777774"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Tejgaon Shilpa Elaka",
+   "nameBn": "তেজগাঁও শিল্পাঞ্চল",
+   "geocode": "2625092",
+   "pop": 108661,
+   "wikidata": "Q19787103",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 20,
+     "part": true,
+     "pop": 4456,
+     "geocode": "2625092020",
+     "wikidata": "Q115777768"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 24,
+     "part": false,
+     "pop": 70245,
+     "geocode": "2625092024",
+     "wikidata": "Q115777773"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 25,
+     "part": true,
+     "pop": 33960,
+     "geocode": "2625092025",
+     "wikidata": "Q97252810"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Turag",
+   "nameBn": "তুরাগ",
+   "geocode": "2625093",
+   "pop": 266064,
+   "wikidata": "Q64781478",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 52,
+     "part": false,
+     "pop": 92327,
+     "geocode": "2625093052"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 53,
+     "part": false,
+     "pop": 103614,
+     "geocode": "2625093053"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 54,
+     "part": false,
+     "pop": 70123,
+     "geocode": "2625093054"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Uttara Paschim",
+   "nameBn": "উত্তরা পশ্চিম",
+   "geocode": "2625094",
+   "pop": 180510,
+   "wikidata": "Q107619479",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 1,
+     "part": true,
+     "pop": 82028,
+     "geocode": "2625094001",
+     "wikidata": "Q25383994"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 51,
+     "part": false,
+     "pop": 98482,
+     "geocode": "2625094051"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Uttara Purba",
+   "nameBn": "উত্তরা পূর্ব",
+   "geocode": "2625095",
+   "pop": 35395,
+   "wikidata": "Q107619583",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 1,
+     "part": true,
+     "pop": 35395,
+     "geocode": "2625095001",
+     "wikidata": "Q25383994"
+    }
+   ]
+  },
+  {
+   "cc": "DNCC",
+   "name": "Uttar Khan",
+   "nameBn": "উত্তরখান",
+   "geocode": "2625096",
+   "pop": 126149,
+   "wikidata": "Q18357617",
+   "wards": [
+    {
+     "cc": "DNCC",
+     "ward": 44,
+     "part": false,
+     "pop": 31861,
+     "geocode": "2625096044"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 45,
+     "part": false,
+     "pop": 50260,
+     "geocode": "2625096045"
+    },
+    {
+     "cc": "DNCC",
+     "ward": 46,
+     "part": false,
+     "pop": 44028,
+     "geocode": "2625096046",
+     "wikidata": "Q97383651"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Bangshal",
+   "nameBn": "বংশাল",
+   "geocode": "2620005",
+   "pop": 176026,
+   "wikidata": "Q14205280",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 27,
+     "part": true,
+     "pop": 1262,
+     "geocode": "2620005027",
+     "wikidata": "Q115782118"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 30,
+     "part": true,
+     "pop": 2624,
+     "geocode": "2620005030",
+     "wikidata": "Q115782121"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 31,
+     "part": true,
+     "pop": 14110,
+     "geocode": "2620005031",
+     "wikidata": "Q115782122"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 32,
+     "part": true,
+     "pop": 23146,
+     "geocode": "2620005032",
+     "wikidata": "Q115782123"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 33,
+     "part": false,
+     "pop": 64566,
+     "geocode": "2620005033",
+     "wikidata": "Q115782124"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 34,
+     "part": false,
+     "pop": 44878,
+     "geocode": "2620005034",
+     "wikidata": "Q115782125"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 35,
+     "part": false,
+     "pop": 25440,
+     "geocode": "2620005035",
+     "wikidata": "Q115782127"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Chawkbazar",
+   "nameBn": "চকবাজার",
+   "geocode": "2620009",
+   "pop": 123053,
+   "wikidata": "Q5105564",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 27,
+     "part": true,
+     "pop": 28310,
+     "geocode": "2620009027",
+     "wikidata": "Q115782118"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 28,
+     "part": false,
+     "pop": 20291,
+     "geocode": "2620009028",
+     "wikidata": "Q115782119"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 29,
+     "part": false,
+     "pop": 55010,
+     "geocode": "2620009029",
+     "wikidata": "Q115782120"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 30,
+     "part": true,
+     "pop": 13297,
+     "geocode": "2620009030",
+     "wikidata": "Q115782121"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 31,
+     "part": true,
+     "pop": 6145,
+     "geocode": "2620009031",
+     "wikidata": "Q115782122"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Demra",
+   "nameBn": "ডেমরা",
+   "geocode": "2620012",
+   "pop": 278836,
+   "wikidata": "Q5256412",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 64,
+     "part": true,
+     "pop": 32601,
+     "geocode": "2620012064",
+     "wikidata": "Q115782153"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 65,
+     "part": true,
+     "pop": 25112,
+     "geocode": "2620012065"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 66,
+     "part": false,
+     "pop": 74876,
+     "geocode": "2620012066",
+     "wikidata": "Q115782155"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 67,
+     "part": false,
+     "pop": 55335,
+     "geocode": "2620012067",
+     "wikidata": "Q106820274"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 68,
+     "part": false,
+     "pop": 48338,
+     "geocode": "2620012068",
+     "wikidata": "Q115782156"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 69,
+     "part": false,
+     "pop": 20157,
+     "geocode": "2620012069",
+     "wikidata": "Q115782157"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 70,
+     "part": false,
+     "pop": 22417,
+     "geocode": "2620012070",
+     "wikidata": "Q115782158"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Dhanmondi",
+   "nameBn": "ধানমন্ডি",
+   "geocode": "2620016",
+   "pop": 75150,
+   "wikidata": "Q3347571",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 15,
+     "part": false,
+     "pop": 75150,
+     "geocode": "2620016015",
+     "wikidata": "Q98557431"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Gendaria",
+   "nameBn": "গেন্ডারিয়া",
+   "geocode": "2620024",
+   "pop": 140307,
+   "wikidata": "Q5530910",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 40,
+     "part": true,
+     "pop": 34984,
+     "geocode": "2620024040",
+     "wikidata": "Q115782132"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 44,
+     "part": true,
+     "pop": 9170,
+     "geocode": "2620024044",
+     "wikidata": "Q115782136"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 45,
+     "part": false,
+     "pop": 52639,
+     "geocode": "2620024045",
+     "wikidata": "Q31728241"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 46,
+     "part": false,
+     "pop": 43514,
+     "geocode": "2620024046",
+     "wikidata": "Q115782138"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Hazaribagh",
+   "nameBn": "হাজারীবাগ",
+   "geocode": "2620028",
+   "pop": 200476,
+   "wikidata": "Q5687766",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 14,
+     "part": false,
+     "pop": 107232,
+     "geocode": "2620028014",
+     "wikidata": "Q115782107"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 22,
+     "part": false,
+     "pop": 93244,
+     "geocode": "2620028022",
+     "wikidata": "Q115782113"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Jatrabari",
+   "nameBn": "যাত্রাবাড়ী",
+   "geocode": "2620029",
+   "pop": 492180,
+   "wikidata": "Q6164667",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 40,
+     "part": true,
+     "pop": 8712,
+     "geocode": "2620029040",
+     "wikidata": "Q115782132"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 48,
+     "part": false,
+     "pop": 63032,
+     "geocode": "2620029048",
+     "wikidata": "Q115782140"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 49,
+     "part": false,
+     "pop": 61293,
+     "geocode": "2620029049",
+     "wikidata": "Q115782141"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 50,
+     "part": false,
+     "pop": 52976,
+     "geocode": "2620029050",
+     "wikidata": "Q115782142"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 61,
+     "part": true,
+     "pop": 44075,
+     "geocode": "2620029061",
+     "wikidata": "Q115782150"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 62,
+     "part": false,
+     "pop": 96853,
+     "geocode": "2620029062",
+     "wikidata": "Q115782151"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 63,
+     "part": false,
+     "pop": 81433,
+     "geocode": "2620029063",
+     "wikidata": "Q115782152"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 64,
+     "part": true,
+     "pop": 24631,
+     "geocode": "2620029064",
+     "wikidata": "Q115782153"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 65,
+     "part": true,
+     "pop": 59175,
+     "geocode": "2620029065",
+     "wikidata": "Q115782154"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Kadamtali",
+   "nameBn": "কদমতলী",
+   "geocode": "2620032",
+   "pop": 424217,
+   "wikidata": "Q18126443",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 52,
+     "part": false,
+     "pop": 41955,
+     "geocode": "2620032052",
+     "wikidata": "Q115782144"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 53,
+     "part": false,
+     "pop": 65764,
+     "geocode": "2620032053",
+     "wikidata": "Q115782145"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 58,
+     "part": false,
+     "pop": 69613,
+     "geocode": "2620032058",
+     "wikidata": "Q115782147"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 59,
+     "part": false,
+     "pop": 57417,
+     "geocode": "2620032059",
+     "wikidata": "Q115782148"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 60,
+     "part": false,
+     "pop": 108824,
+     "geocode": "2620032060",
+     "wikidata": "Q115782149"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 61,
+     "part": true,
+     "pop": 45010,
+     "geocode": "2620032061",
+     "wikidata": "Q115782150"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 65,
+     "part": true,
+     "pop": 35634,
+     "geocode": "2620032065",
+     "wikidata": "Q115782154"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Kalabagan",
+   "nameBn": "কলাবাগান",
+   "geocode": "2620033",
+   "pop": 114258,
+   "wikidata": "Q23930540",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 16,
+     "part": false,
+     "pop": 77098,
+     "geocode": "2620033016",
+     "wikidata": "Q115782108"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 17,
+     "part": true,
+     "pop": 37160,
+     "geocode": "2620033017",
+     "wikidata": "Q115782109"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Kamrangirchar",
+   "nameBn": "কামরাঙ্গীরচর",
+   "geocode": "2620034",
+   "pop": 372302,
+   "wikidata": "Q6359633",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 55,
+     "part": false,
+     "pop": 144017,
+     "geocode": "2620034055",
+     "wikidata": "Q64358994"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 56,
+     "part": false,
+     "pop": 138848,
+     "geocode": "2620034056",
+     "wikidata": "Q97383457"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 57,
+     "part": false,
+     "pop": 89437,
+     "geocode": "2620034057",
+     "wikidata": "Q54317650"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Khilgaon",
+   "nameBn": "খিলগাঁও",
+   "geocode": "2620036",
+   "pop": 380747,
+   "wikidata": "Q6401623",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 1,
+     "part": false,
+     "pop": 70477,
+     "geocode": "2620036001",
+     "wikidata": "Q25093915"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 2,
+     "part": false,
+     "pop": 105460,
+     "geocode": "2620036002",
+     "wikidata": "Q98598189"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 3,
+     "part": false,
+     "pop": 161609,
+     "geocode": "2620036003",
+     "wikidata": "Q98598242"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 74,
+     "part": true,
+     "pop": 9001,
+     "geocode": "2620036074",
+     "wikidata": "Q115782162"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 75,
+     "part": false,
+     "pop": 34200,
+     "geocode": "2620036075",
+     "wikidata": "Q115782163"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Kotwali",
+   "nameBn": "কোতোয়ালী",
+   "geocode": "2620040",
+   "pop": 49085,
+   "wikidata": "Q5268741",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 32,
+     "part": true,
+     "pop": 9161,
+     "geocode": "2620040032",
+     "wikidata": "Q115782123"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 36,
+     "part": false,
+     "pop": 25734,
+     "geocode": "2620040036",
+     "wikidata": "Q115782128"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 37,
+     "part": false,
+     "pop": 14190,
+     "geocode": "2620040037",
+     "wikidata": "Q115782129"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Lalbagh",
+   "nameBn": "লালবাগ",
+   "geocode": "2620042",
+   "pop": 186025,
+   "wikidata": "Q5286603",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 23,
+     "part": false,
+     "pop": 47010,
+     "geocode": "2620042023",
+     "wikidata": "Q115782114"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 24,
+     "part": false,
+     "pop": 64277,
+     "geocode": "2620042024",
+     "wikidata": "Q115782115"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 25,
+     "part": false,
+     "pop": 31420,
+     "geocode": "2620042025",
+     "wikidata": "Q115782116"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 26,
+     "part": false,
+     "pop": 43318,
+     "geocode": "2620042026",
+     "wikidata": "Q115782117"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Motijheel",
+   "nameBn": "মতিঝিল",
+   "geocode": "2620054",
+   "pop": 83588,
+   "wikidata": "Q6917700",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 8,
+     "part": false,
+     "pop": 32863,
+     "geocode": "2620054008",
+     "wikidata": "Q115782101"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 9,
+     "part": false,
+     "pop": 30296,
+     "geocode": "2620054009",
+     "wikidata": "Q115782102"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 10,
+     "part": false,
+     "pop": 20429,
+     "geocode": "2620054010",
+     "wikidata": "Q115782103"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Mugda",
+   "nameBn": "মুগদা",
+   "geocode": "2620057",
+   "pop": 208974,
+   "wikidata": "Q123539728",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 6,
+     "part": false,
+     "pop": 72195,
+     "geocode": "2620057006",
+     "wikidata": "Q115782099"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 7,
+     "part": false,
+     "pop": 56424,
+     "geocode": "2620057007",
+     "wikidata": "Q115782100"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 71,
+     "part": false,
+     "pop": 52781,
+     "geocode": "2620057071",
+     "wikidata": "Q115782159"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 72,
+     "part": false,
+     "pop": 27574,
+     "geocode": "2620057072",
+     "wikidata": "Q115782160"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "New Market",
+   "nameBn": "নিউ মার্কেট",
+   "geocode": "2620063",
+   "pop": 54220,
+   "wikidata": "Q18128687",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 18,
+     "part": false,
+     "pop": 54220,
+     "geocode": "2620063018",
+     "wikidata": "Q97249140"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Paltan",
+   "nameBn": "পল্টন",
+   "geocode": "2620065",
+   "pop": 53914,
+   "wikidata": "Q7128762",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 13,
+     "part": false,
+     "pop": 52585,
+     "geocode": "2620065013",
+     "wikidata": "Q115782106"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 19,
+     "part": true,
+     "pop": 1241,
+     "geocode": "2620065019",
+     "wikidata": "Q115782110"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 20,
+     "part": true,
+     "pop": 88,
+     "geocode": "2620065020",
+     "wikidata": "Q115782111"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Ramna",
+   "nameBn": "রমনা",
+   "geocode": "2620066",
+   "pop": 56759,
+   "wikidata": "Q7215487",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 19,
+     "part": true,
+     "pop": 56759,
+     "geocode": "2620066019",
+     "wikidata": "Q115782110"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Sabujbagh",
+   "nameBn": "সবুজবাগ",
+   "geocode": "2620068",
+   "pop": 258518,
+   "wikidata": "Q7396478",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 4,
+     "part": false,
+     "pop": 87903,
+     "geocode": "2620068004",
+     "wikidata": "Q115782096"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 5,
+     "part": false,
+     "pop": 69389,
+     "geocode": "2620068005",
+     "wikidata": "Q115782098"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 73,
+     "part": false,
+     "pop": 46137,
+     "geocode": "2620068073",
+     "wikidata": "Q115782161"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 74,
+     "part": true,
+     "pop": 55089,
+     "geocode": "2620068074",
+     "wikidata": "Q115782162"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Shahbagh",
+   "nameBn": "শাহবাগ",
+   "geocode": "2620075",
+   "pop": 63765,
+   "wikidata": "Q3348278",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 20,
+     "part": true,
+     "pop": 28547,
+     "geocode": "2620075020",
+     "wikidata": "Q115782111"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 21,
+     "part": false,
+     "pop": 35218,
+     "geocode": "2620075021",
+     "wikidata": "Q115782112"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Shahjahanpur",
+   "nameBn": "শাহজাহানপুর",
+   "geocode": "2620073",
+   "pop": 111777,
+   "wikidata": "Q121289961",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 11,
+     "part": false,
+     "pop": 55659,
+     "geocode": "2620073011",
+     "wikidata": "Q115782104"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 12,
+     "part": false,
+     "pop": 56118,
+     "geocode": "2620073012",
+     "wikidata": "Q115782105"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Sher-e-Bangla Nagar",
+   "nameBn": "শেরে বাংলা নগর",
+   "geocode": "2620080",
+   "pop": 17033,
+   "wikidata": "Q7494590",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 17,
+     "part": true,
+     "pop": 17033,
+     "geocode": "2620080017",
+     "wikidata": "Q115782109"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Shyampur",
+   "nameBn": "শ্যামপুর",
+   "geocode": "2620076",
+   "pop": 173805,
+   "wikidata": "Q7491687",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 47,
+     "part": false,
+     "pop": 44551,
+     "geocode": "2620076047",
+     "wikidata": "Q115782139"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 51,
+     "part": false,
+     "pop": 70701,
+     "geocode": "2620076051",
+     "wikidata": "Q115782143"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 54,
+     "part": false,
+     "pop": 58553,
+     "geocode": "2620076054",
+     "wikidata": "Q115782146"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Sutrapur",
+   "nameBn": "সূত্রাপুর",
+   "geocode": "2620088",
+   "pop": 85033,
+   "wikidata": "Q7650120",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 42,
+     "part": false,
+     "pop": 29684,
+     "geocode": "2620088042",
+     "wikidata": "Q115782134"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 43,
+     "part": false,
+     "pop": 37548,
+     "geocode": "2620088043",
+     "wikidata": "Q115782135"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 44,
+     "part": true,
+     "pop": 17801,
+     "geocode": "2620088044",
+     "wikidata": "Q115782136"
+    }
+   ]
+  },
+  {
+   "cc": "DSCC",
+   "name": "Wari",
+   "nameBn": "ওয়ারী",
+   "geocode": "2620098",
+   "pop": 125015,
+   "wikidata": "Q7969416",
+   "wards": [
+    {
+     "cc": "DSCC",
+     "ward": 38,
+     "part": false,
+     "pop": 36259,
+     "geocode": "2620098038",
+     "wikidata": "Q115782130"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 39,
+     "part": false,
+     "pop": 44386,
+     "geocode": "2620098039",
+     "wikidata": "Q115782131"
+    },
+    {
+     "cc": "DSCC",
+     "ward": 41,
+     "part": false,
+     "pop": 44370,
+     "geocode": "2620098041",
+     "wikidata": "Q115782133"
+    }
+   ]
+  }
+ ]
+}

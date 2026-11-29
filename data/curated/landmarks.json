@@ -1,0 +1,733 @@
+{
+  "_about": "Curated landmark list. Only names and categories are written by hand. Coordinates and Bangla names are resolved by the pipeline from OSM and Wikidata (step 'landmarks'); 'verified' is true only when both sources exist and agree within 'tolM' metres. Optional pins: 'wikidata' (QID) and 'osm' (n/w/r + id) override the automatic search once a match has been reviewed; 'search' overrides the search text; 'osmName' is a regex used to find the OSM feature.",
+  "_policy": "No political sites or names of politicians in gameplay text. Places whose official name changed recently keep the name OSM currently uses; aliases are listed in 'aka'.",
+  "landmarks": [
+    {
+      "id": "bashundhara-city",
+      "en": "Bashundhara City",
+      "cat": "shopping",
+      "search": "Bashundhara City shopping mall",
+      "osmName": "Bashundhara City|বসুন্ধরা সিটি"
+    },
+    {
+      "id": "jamuna-future-park",
+      "en": "Jamuna Future Park",
+      "cat": "shopping",
+      "osmName": "Jamuna Future Park|যমুনা ফিউচার পার্ক"
+    },
+    {
+      "id": "police-plaza-concord",
+      "en": "Police Plaza Concord",
+      "cat": "shopping",
+      "osmName": "Police Plaza"
+    },
+    {
+      "id": "shimanto-shambhar",
+      "en": "Shimanto Shambhar",
+      "cat": "shopping",
+      "osmName": "Shimanto Sha?mbh?ar|সীমান্ত সম্ভার"
+    },
+    {
+      "id": "eastern-plaza",
+      "en": "Eastern Plaza",
+      "cat": "shopping",
+      "osmName": "Eastern Plaza|ইস্টার্ন প্লাজা"
+    },
+    {
+      "id": "mouchak-market",
+      "en": "Mouchak Market",
+      "cat": "shopping",
+      "osmName": "Mou?chak Market"
+    },
+    {
+      "id": "gausia-market",
+      "en": "Gausia Market",
+      "cat": "market",
+      "osmName": "^Gaus?ia Market|গাউছিয়া মার্কেট|গাউসিয়া মার্কেট"
+    },
+    {
+      "id": "chandni-chowk",
+      "en": "Chandni Chowk Market",
+      "cat": "market",
+      "osmName": "Chandni Cho[wu]k|চাঁদনী ?চক"
+    },
+    {
+      "id": "new-market",
+      "en": "New Market",
+      "cat": "market",
+      "search": "New Market Dhaka",
+      "osmName": "^(Dhaka )?New ?Market$|^নিউ ?মার্কেট$",
+      "wikidata": "Q7009999",
+      "tolM": 500
+    },
+    {
+      "id": "gulistan",
+      "en": "Gulistan",
+      "cat": "market",
+      "search": "Gulistan Dhaka neighbourhood",
+      "osmName": "^Gulistan|^গুলিস্তান",
+      "wikidata": "Q16056323",
+      "tolM": 800
+    },
+    {
+      "id": "karwan-bazar",
+      "en": "Karwan Bazar",
+      "cat": "market",
+      "search": "Karwan Bazar",
+      "osmName": "^Ka[wr]+an Bazar|^কারওয়ান বাজার|^কাওরান বাজার",
+      "wikidata": "Q6380065",
+      "osm": "w297300279",
+      "tolM": 600
+    },
+    {
+      "id": "kaptan-bazar",
+      "en": "Kaptan Bazar",
+      "cat": "market",
+      "osmName": "Kaptan Bazar|কাপ্তান বাজার"
+    },
+    {
+      "id": "banga-bazar",
+      "en": "Banga Bazar",
+      "cat": "market",
+      "osmName": "Banga ?Bazar|বঙ্গবাজার",
+      "hold": "OSM has only junction nodes (\"বঙ্গবাজার মোড়\") and no market feature; the market burned in 2023 and was being rebuilt"
+    },
+    {
+      "id": "nilkhet-book-market",
+      "en": "Nilkhet Book Market",
+      "cat": "market",
+      "search": "Nilkhet",
+      "osmName": "Nilkhet"
+    },
+    {
+      "id": "chawkbazar-old-dhaka",
+      "en": "Chawkbazar",
+      "cat": "market",
+      "search": "Chowk Bazaar Dhaka",
+      "osmName": "^Cho?wk ?Ba[sz]a+r|^চকবাজার",
+      "wikidata": "Q5105559"
+    },
+    {
+      "id": "mohammadpur-krishi-market",
+      "en": "Mohammadpur Krishi Market",
+      "cat": "market",
+      "osmName": "Krishi Market"
+    },
+    {
+      "id": "titas-gas-bhaban",
+      "en": "Titas Gas Bhaban",
+      "cat": "office",
+      "search": "Titas Gas Transmission and Distribution",
+      "osmName": "Titas Gas|তিতাস গ্যাস",
+      "hold": "OSM has no feature named Titas Gas Bhaban (closest: \"Titas Gas T&D Company Limited\" n5993874054 and a mis-named node n3998168537); Wikidata Q7809902 has no coordinates; the official site address could not be confirmed — needs a check"
+    },
+    {
+      "id": "petrobangla",
+      "en": "Petrobangla (Petrocentre)",
+      "cat": "office",
+      "search": "Petrobangla",
+      "osmName": "Petro ?(bangla|centre|center)|পেট্রোবাংলা|পেট্রোসেন্টার",
+      "osm": "n8779042935",
+      "check": {
+        "type": "official-address",
+        "source": "https://petrobangla.org.bd/pages/static-pages/6922df12933eb65569e1fab5",
+        "address": "পেট্রোসেন্টার, ৩ কাওরান বাজার বা/এ ঢাকা-১২১৫",
+        "nearWikidata": "Q6380065",
+        "withinM": 800
+      }
+    },
+    {
+      "id": "bangladesh-bank",
+      "en": "Bangladesh Bank",
+      "cat": "office",
+      "osmName": "^Bangladesh Bank"
+    },
+    {
+      "id": "btv-bhaban",
+      "en": "BTV Bhaban",
+      "cat": "office",
+      "search": "Bangladesh Television",
+      "osmName": "BTV|Bangladesh Television"
+    },
+    {
+      "id": "jatiya-sangsad-bhaban",
+      "en": "Jatiya Sangsad Bhaban",
+      "cat": "heritage",
+      "tolM": 600,
+      "osmName": "Jatiya Sangsad|National Parliament|জাতীয় সংসদ ভবন"
+    },
+    {
+      "id": "bangladesh-secretariat",
+      "en": "Bangladesh Secretariat",
+      "cat": "government",
+      "tolM": 500,
+      "osmName": "^Bangladesh Secretariat$|^Secretariat$"
+    },
+    {
+      "id": "supreme-court",
+      "en": "Supreme Court of Bangladesh",
+      "cat": "government",
+      "tolM": 500,
+      "osmName": "Supreme Court"
+    },
+    {
+      "id": "ahsan-manzil",
+      "en": "Ahsan Manzil",
+      "cat": "heritage",
+      "osmName": "Ahsan Manzil"
+    },
+    {
+      "id": "lalbagh-fort",
+      "en": "Lalbagh Fort",
+      "cat": "heritage",
+      "tolM": 500,
+      "osmName": "Lalbagh Fort|Lalbag Kella|Lalbagh Kella",
+      "wikidata": "Q1801226",
+      "osm": "r8665449"
+    },
+    {
+      "id": "star-mosque",
+      "en": "Star Mosque",
+      "cat": "religious",
+      "search": "Star Mosque Dhaka",
+      "osmName": "Star Mosque|Tara Masjid$|^তারা মসজিদ",
+      "wikidata": "Q2993411",
+      "osm": "w245019710"
+    },
+    {
+      "id": "baitul-mukarram",
+      "en": "Baitul Mukarram",
+      "cat": "religious",
+      "search": "Baitul Mukarram National Mosque",
+      "osmName": "Baitul Mukarram"
+    },
+    {
+      "id": "dhakeshwari-temple",
+      "en": "Dhakeshwari Temple",
+      "cat": "religious",
+      "search": "Dhakeshwari National Temple",
+      "osmName": "Dhakeshwari"
+    },
+    {
+      "id": "armenian-church",
+      "en": "Armenian Church",
+      "cat": "religious",
+      "search": "Armenian Church Dhaka",
+      "osmName": "Armenian Church|Holy Resurrection"
+    },
+    {
+      "id": "khan-mohammad-mridha-mosque",
+      "en": "Khan Mohammad Mridha Mosque",
+      "cat": "heritage",
+      "osmName": "Mridha"
+    },
+    {
+      "id": "sat-gambuj-mosque",
+      "en": "Sat Gambuj Mosque",
+      "cat": "heritage",
+      "search": "Sat Gambuj Mosque",
+      "osmName": "Sat Gam?bu[jz]|Saat Gombuj|Sat Gombuj"
+    },
+    {
+      "id": "hussaini-dalan",
+      "en": "Hussaini Dalan",
+      "cat": "religious",
+      "osmName": "Hos?u?s?saini Dalan"
+    },
+    {
+      "id": "bara-katra",
+      "en": "Bara Katra",
+      "cat": "heritage",
+      "osmName": "Bara Katra|Boro Katra"
+    },
+    {
+      "id": "choto-katra",
+      "en": "Choto Katra",
+      "cat": "heritage",
+      "osmName": "Cho[t]+o Katra"
+    },
+    {
+      "id": "ruplal-house",
+      "en": "Ruplal House",
+      "cat": "heritage",
+      "osmName": "Ruplal"
+    },
+    {
+      "id": "rose-garden-palace",
+      "en": "Rose Garden Palace",
+      "cat": "heritage",
+      "osmName": "^Rose Garden|রোজ গার্ডেন"
+    },
+    {
+      "id": "curzon-hall",
+      "en": "Curzon Hall",
+      "cat": "heritage",
+      "osmName": "Curzon Hall"
+    },
+    {
+      "id": "shaheed-minar",
+      "en": "Central Shaheed Minar",
+      "cat": "heritage",
+      "search": "Shaheed Minar Dhaka",
+      "osmName": "Shaheed Minar|Shahid Minar",
+      "wikidata": "Q2425991"
+    },
+    {
+      "id": "aparajeyo-bangla",
+      "en": "Aparajeyo Bangla",
+      "cat": "heritage",
+      "osmName": "Aparajeyo"
+    },
+    {
+      "id": "national-museum",
+      "en": "Bangladesh National Museum",
+      "cat": "culture",
+      "osmName": "National Museum"
+    },
+    {
+      "id": "liberation-war-museum",
+      "en": "Liberation War Museum",
+      "cat": "culture",
+      "osmName": "Liberation War Museum|Muktijuddho Jadughor",
+      "wikidata": "Q2912841"
+    },
+    {
+      "id": "bangla-academy",
+      "en": "Bangla Academy",
+      "cat": "culture",
+      "osmName": "Bangla Academy"
+    },
+    {
+      "id": "shilpakala-academy",
+      "en": "Bangladesh Shilpakala Academy",
+      "cat": "culture",
+      "osmName": "Shilpa ?kala",
+      "wikidata": "Q7496777"
+    },
+    {
+      "id": "chhayanaut",
+      "en": "Chhayanaut",
+      "cat": "culture",
+      "osmName": "Chh?ayanaut|ছায়ানট"
+    },
+    {
+      "id": "baldha-garden",
+      "en": "Baldha Garden",
+      "cat": "park",
+      "osmName": "Baldha"
+    },
+    {
+      "id": "suhrawardy-udyan",
+      "en": "Suhrawardy Udyan",
+      "cat": "park",
+      "tolM": 800,
+      "osmName": "Suhrawardy Udyan|Suhrawardi Udyan"
+    },
+    {
+      "id": "ramna-park",
+      "en": "Ramna Park",
+      "cat": "park",
+      "tolM": 700,
+      "osmName": "^Ramna Park"
+    },
+    {
+      "id": "dhanmondi-lake",
+      "en": "Dhanmondi Lake",
+      "cat": "water",
+      "tolM": 1500,
+      "osmName": "Dhanmondi Lake"
+    },
+    {
+      "id": "gulshan-lake",
+      "en": "Gulshan Lake",
+      "cat": "water",
+      "tolM": 2000,
+      "osmName": "Gulshan Lake"
+    },
+    {
+      "id": "hatirjheel",
+      "en": "Hatirjheel",
+      "cat": "water",
+      "tolM": 3000,
+      "osmName": "Hatir ?jheel"
+    },
+    {
+      "id": "rabindra-sarobar",
+      "en": "Rabindra Sarobar",
+      "cat": "culture",
+      "osmName": "Rabindra Sh?arobar|রবীন্দ্র সরোবর"
+    },
+    {
+      "id": "national-botanical-garden",
+      "en": "National Botanical Garden",
+      "cat": "park",
+      "tolM": 1000,
+      "osmName": "Botanical Garden"
+    },
+    {
+      "id": "national-zoo",
+      "en": "Bangladesh National Zoo",
+      "cat": "park",
+      "tolM": 1000,
+      "search": "Bangladesh National Zoo",
+      "osmName": "National Zoo|Dhaka Zoo"
+    },
+    {
+      "id": "buriganga",
+      "en": "Buriganga River",
+      "cat": "water",
+      "tolM": 3000,
+      "osmName": "^Buriganga"
+    },
+    {
+      "id": "turag",
+      "en": "Turag River",
+      "cat": "water",
+      "tolM": 15000,
+      "osmName": "^Turag River|^Turag$"
+    },
+    {
+      "id": "balu",
+      "en": "Balu River",
+      "cat": "water",
+      "tolM": 15000,
+      "osmName": "^Balu"
+    },
+    {
+      "id": "dhaka-university",
+      "en": "University of Dhaka",
+      "cat": "education",
+      "tolM": 1000,
+      "osmName": "^University of Dhaka$|^Dhaka University$"
+    },
+    {
+      "id": "buet",
+      "en": "Bangladesh University of Engineering and Technology",
+      "cat": "education",
+      "tolM": 800,
+      "osmName": "Bangladesh University of Engineering|BUET"
+    },
+    {
+      "id": "jagannath-university",
+      "en": "Jagannath University",
+      "cat": "education",
+      "osmName": "Jagannath University"
+    },
+    {
+      "id": "north-south-university",
+      "en": "North South University",
+      "cat": "education",
+      "osmName": "North South University"
+    },
+    {
+      "id": "brac-university",
+      "en": "BRAC University",
+      "cat": "education",
+      "tolM": 3000,
+      "osmName": "BRAC University"
+    },
+    {
+      "id": "iub",
+      "en": "Independent University, Bangladesh",
+      "cat": "education",
+      "osmName": "Independent University"
+    },
+    {
+      "id": "east-west-university",
+      "en": "East West University",
+      "cat": "education",
+      "osmName": "East West University"
+    },
+    {
+      "id": "aiub",
+      "en": "American International University-Bangladesh",
+      "cat": "education",
+      "osmName": "American International University",
+      "osm": "w586535444"
+    },
+    {
+      "id": "dhaka-college",
+      "en": "Dhaka College",
+      "cat": "education",
+      "osmName": "^Dhaka College$"
+    },
+    {
+      "id": "notre-dame-college",
+      "en": "Notre Dame College",
+      "cat": "education",
+      "search": "Notre Dame College Dhaka",
+      "osmName": "Notre Dame College"
+    },
+    {
+      "id": "eden-college",
+      "en": "Eden Mohila College",
+      "cat": "education",
+      "osmName": "Eden"
+    },
+    {
+      "id": "sau",
+      "en": "Sher-e-Bangla Agricultural University",
+      "cat": "education",
+      "osmName": "Agricultural University"
+    },
+    {
+      "id": "dmch",
+      "en": "Dhaka Medical College Hospital",
+      "cat": "hospital",
+      "tolM": 500,
+      "osmName": "Dhaka Medical College"
+    },
+    {
+      "id": "bmu",
+      "en": "Bangladesh Medical University (formerly BSMMU)",
+      "cat": "hospital",
+      "tolM": 500,
+      "search": "Bangabandhu Sheikh Mujib Medical University",
+      "osmName": "Medical University|BSMMU|PG Hospital"
+    },
+    {
+      "id": "square-hospital",
+      "en": "Square Hospital",
+      "cat": "hospital",
+      "search": "Square Hospital Dhaka",
+      "osmName": "^Square Hospital"
+    },
+    {
+      "id": "evercare-dhaka",
+      "en": "Evercare Hospital Dhaka",
+      "cat": "hospital",
+      "search": "Evercare Hospital Dhaka",
+      "osmName": "Evercare|Apollo Hospital"
+    },
+    {
+      "id": "united-hospital",
+      "en": "Continental Hospital (formerly United Hospital)",
+      "cat": "hospital",
+      "search": "United Hospital Dhaka",
+      "osmName": "^United Hospital|^ইউনাইটেড হাসপাতাল",
+      "aka": [
+        "United Hospital"
+      ],
+      "osm": "w23780888"
+    },
+    {
+      "id": "labaid",
+      "en": "Labaid Specialized Hospital",
+      "cat": "hospital",
+      "osmName": "Labaid"
+    },
+    {
+      "id": "ibn-sina-dhanmondi",
+      "en": "Ibn Sina Hospital (Dhanmondi)",
+      "cat": "hospital",
+      "search": "Ibn Sina Hospital Dhaka",
+      "osmName": "Ibn ?Sina"
+    },
+    {
+      "id": "holy-family",
+      "en": "Holy Family Red Crescent Medical College Hospital",
+      "cat": "hospital",
+      "osmName": "Holy Family"
+    },
+    {
+      "id": "mitford",
+      "en": "Sir Salimullah Medical College (Mitford Hospital)",
+      "cat": "hospital",
+      "search": "Sir Salimullah Medical College",
+      "osmName": "Salimullah Medical|Mitford|সলিমুল্লাহ মেডিকেল|মিটফোর্ড",
+      "wikidata": "Q7528929"
+    },
+    {
+      "id": "suhrawardy-hospital",
+      "en": "Shaheed Suhrawardy Medical College Hospital",
+      "cat": "hospital",
+      "search": "Shaheed Suhrawardy Medical College",
+      "osmName": "Suhrawardy (Medical|Hospital)"
+    },
+    {
+      "id": "nicvd",
+      "en": "National Institute of Cardiovascular Diseases",
+      "cat": "hospital",
+      "osmName": "Cardiovascular Diseases|হৃদরোগ ইনস্টিটিউট",
+      "osm": "n4929887711"
+    },
+    {
+      "id": "kurmitola-hospital",
+      "en": "Kurmitola General Hospital",
+      "cat": "hospital",
+      "osmName": "Kurmitola"
+    },
+    {
+      "id": "birdem",
+      "en": "BIRDEM General Hospital",
+      "cat": "hospital",
+      "osmName": "BIRDEM"
+    },
+    {
+      "id": "dhaka-shishu-hospital",
+      "en": "Dhaka Shishu Hospital",
+      "cat": "hospital",
+      "osmName": "Shishu Hospital"
+    },
+    {
+      "id": "icddrb",
+      "en": "icddr,b",
+      "cat": "hospital",
+      "search": "International Centre for Diarrhoeal Disease Research, Bangladesh",
+      "osmName": "icddr|Cholera Hospital"
+    },
+    {
+      "id": "mugda-hospital",
+      "en": "Mugda Medical College Hospital",
+      "cat": "hospital",
+      "osmName": "Mugda (Medical|General)"
+    },
+    {
+      "id": "airport",
+      "en": "Hazrat Shahjalal International Airport",
+      "cat": "transport",
+      "tolM": 3000,
+      "osmName": "Shahjalal International"
+    },
+    {
+      "id": "kamalapur-station",
+      "en": "Kamalapur Railway Station",
+      "cat": "transport",
+      "search": "Kamalapur railway station",
+      "osmName": "Kamalapur"
+    },
+    {
+      "id": "airport-station",
+      "en": "Airport Railway Station",
+      "cat": "transport",
+      "search": "Dhaka Airport railway station",
+      "osmName": "Airport Railway Station|^Airport$|Biman Bandar Railway"
+    },
+    {
+      "id": "tejgaon-station",
+      "en": "Tejgaon Railway Station",
+      "cat": "transport",
+      "osmName": "Tejgaon Railway|^Tejgaon$"
+    },
+    {
+      "id": "sadarghat",
+      "en": "Sadarghat Launch Terminal",
+      "cat": "transport",
+      "search": "Sadarghat",
+      "osmName": "Sadarghat"
+    },
+    {
+      "id": "gabtoli-terminal",
+      "en": "Gabtoli Bus Terminal",
+      "cat": "transport",
+      "search": "Gabtoli",
+      "osmName": "Gabtoli"
+    },
+    {
+      "id": "mohakhali-terminal",
+      "en": "Mohakhali Bus Terminal",
+      "cat": "transport",
+      "search": "Mohakhali Bus Terminal",
+      "osmName": "Mohakhali (Bus|Inter)"
+    },
+    {
+      "id": "sayedabad-terminal",
+      "en": "Sayedabad Bus Terminal",
+      "cat": "transport",
+      "search": "Sayedabad Bus Terminal",
+      "osmName": "Sa[yi]edabad"
+    },
+    {
+      "id": "national-stadium",
+      "en": "National Stadium (Dhaka)",
+      "cat": "stadium",
+      "search": "Bangabandhu National Stadium",
+      "osmName": "National Stadium"
+    },
+    {
+      "id": "mirpur-stadium",
+      "en": "Sher-e-Bangla National Cricket Stadium",
+      "cat": "stadium",
+      "osmName": "Sher-e-Bangla National Cricket|Shere Bangla National Cricket|Mirpur Stadium"
+    },
+    {
+      "id": "hockey-stadium",
+      "en": "Maulana Bhasani Hockey Stadium",
+      "cat": "stadium",
+      "osmName": "Hockey Stadium"
+    },
+    {
+      "id": "army-stadium",
+      "en": "Bangladesh Army Stadium",
+      "cat": "stadium",
+      "osmName": "Army Stadium"
+    },
+    {
+      "id": "kamalapur-stadium",
+      "en": "Kamalapur Stadium",
+      "cat": "stadium",
+      "search": "Bir Shrestha Shaheed Shipahi Mostafa Kamal Stadium",
+      "osmName": "Mostafa Kamal Stadium|Kamalapur Stadium"
+    },
+    {
+      "id": "holy-rosary-church",
+      "en": "Holy Rosary Church",
+      "cat": "religious",
+      "search": "Holy Rosary Church Tejgaon",
+      "osmName": "Holy Rosary"
+    },
+    {
+      "id": "dharmarajika",
+      "en": "Dharmarajika Buddhist Monastery",
+      "cat": "religious",
+      "search": "Dharmarajika Bauddha Vihara",
+      "osmName": "Dharmara[jz]ika|ধর্মরাজিক"
+    },
+    {
+      "id": "ramakrishna-mission",
+      "en": "Ramakrishna Mission (Dhaka)",
+      "cat": "religious",
+      "search": "Ramakrishna Mission Dhaka",
+      "osmName": "Ramakrishna Mission$|Ramakrishna Math|রামকৃষ্ণ মিশন$|রামকৃষ্ণ মঠ"
+    },
+    {
+      "id": "intercontinental",
+      "en": "InterContinental Dhaka",
+      "cat": "hotel",
+      "osmName": "InterContinental|Intercontinental"
+    },
+    {
+      "id": "pan-pacific-sonargaon",
+      "en": "Pan Pacific Sonargaon",
+      "cat": "hotel",
+      "search": "Pan Pacific Sonargaon Dhaka",
+      "osmName": "Sonargaon Hotel|Pan Pacific|সোনারগাঁও হোটেল|প্যান প্যাসিফিক"
+    },
+    {
+      "id": "radisson-blu",
+      "en": "Radisson Blu Dhaka Water Garden",
+      "cat": "hotel",
+      "osmName": "Radisson|র‍্যাডিসন|রেডিসন"
+    },
+    {
+      "id": "bangabhaban",
+      "en": "Bangabhaban",
+      "cat": "government",
+      "tolM": 600,
+      "osmName": "Bangabhaban|Bangabhabon"
+    },
+    {
+      "id": "dhaka-stock-exchange",
+      "en": "Dhaka Stock Exchange",
+      "cat": "office",
+      "osmName": "Dhaka Stock Exchange"
+    },
+    {
+      "id": "bashundhara-r-a",
+      "en": "Bashundhara International Convention City",
+      "cat": "culture",
+      "search": "International Convention City Bashundhara",
+      "osmName": "Convention City"
+    }
+  ]
+}

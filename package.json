@@ -1,0 +1,38 @@
+{
+  "name": "goli",
+  "version": "0.0.1",
+  "description": "Goli — a mobile-first delivery game on the real map of Dhaka",
+  "scripts": {
+    "data": "tsx pipeline/run.ts",
+    "data:step": "tsx pipeline/run.ts --only",
+    "verify": "tsx pipeline/run.ts --only verify",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rashedsarder13/dhaka-city-game.git"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rashedsarder13/dhaka-city-game/issues"
+  },
+  "homepage": "https://github.com/rashedsarder13/dhaka-city-game#readme",
+  "devDependencies": {
+    "@duckdb/node-api": "^2.0.1-r.1",
+    "@turf/turf": "^7.4.0",
+    "@types/adm-zip": "^0.5.8",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.11",
+    "adm-zip": "^0.6.1",
+    "geotiff": "^3.0.5",
+    "osm-pbf-parser-node": "^1.1.4",
+    "osmtogeojson": "^3.0.0-beta.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "undici": "^8.14.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

@@ -1,0 +1,28 @@
+{
+  "_about": "MRT Line 6 status. Station list and order come from DMTCL (parsed by the pipeline); OSM supplies geometry. Status is NOT taken from OSM tags alone: it is set here from dated, cited sources and must be re-checked when refreshing data.",
+  "line": {
+    "id": "mrt6",
+    "en": "MRT Line 6",
+    "bn": "এমআরটি লাইন-৬",
+    "operator": "Dhaka Mass Transit Company Limited (DMTCL)"
+  },
+  "status": {
+    "checkedOn": "2026-11-29",
+    "operatingFrom": "উত্তরা উত্তর",
+    "operatingTo": "মতিঝিল",
+    "sources": [
+      { "what": "Official station list (17 stations incl. Kamalapur)", "url": "https://dmtcl.gov.bd/pages/static-pages/6922e038933eb65569e260f0", "date": "page content updated 2023-10-04" },
+      { "what": "Motijheel–Kamalapur extension: civil works 84.85 %, commercial opening expected July 2027", "url": "https://www.bssnews.net/news/435899", "date": "2026-10-17" },
+      { "what": "Same timeline (July 2027)", "url": "https://www.tbsnews.net/bangladesh/infrastructure/metro-rails-motijheel-kamalapur-expected-open-july-next-year-1575556", "date": "2026-10" },
+      { "what": "OSM tags Kamalapur metro station as railway=proposed; route relations r15060935/r15060936 run Uttara North–Motijheel", "url": "https://www.openstreetmap.org/relation/15060935", "date": "Geofabrik extract 2026-11-29" }
+    ],
+    "notOperating": {
+      "কমলাপুর": "under construction — expected July 2027 (not confirmed; schedule has slipped at least twice)"
+    }
+  },
+  "aliases": {
+    "উত্তরা সেন্টার": ["উত্তরা মধ্য"],
+    "মিরপুর-১১": ["মিরপুর ১১"],
+    "মিরপুর-১০": ["মিরপুর ১০"]
+  }
+}
